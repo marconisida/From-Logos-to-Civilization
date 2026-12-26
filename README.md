@@ -4,6 +4,8 @@
 
 **Marco Nisida · Edizione originale italiana 1.0 · 26 dicembre 2026 · 68 pagine**
 
+**DOI** [10.5281/zenodo.25650268](https://doi.org/10.5281/zenodo.25650268) · [Zenodo](https://zenodo.org/records/25650268)
+
 [**Leggi il volume**](Dal-Logos-alla-civilta-IT-v1.0.pdf) · [Scarica il PDF](https://github.com/marconisida/From-Logos-to-Civilization/raw/v1.0/Dal-Logos-alla-civilta-IT-v1.0.pdf) · [Bibliografia](Bibliografia.md) · [Ricerche](Research.md)
 
 > Quando venni al mondo era già scomparsa la maggior parte degli uomini ai quali debbo la facoltà di concepire il pensiero che mi accingo a esporre.
@@ -30,7 +32,7 @@ The full text is in Italian. [Read the original edition](Dal-Logos-alla-civilta-
 
 ## Citazione
 
-Nisida, Marco (2026). *Dal Logos alla civiltà. Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali*. Edizione italiana 1.0. [GitHub, v1.0](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.0).
+Nisida, Marco (2026). *Dal Logos alla civiltà. Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali*. Edizione italiana 1.0. Zenodo. [https://doi.org/10.5281/zenodo.25650268](https://doi.org/10.5281/zenodo.25650268) · [GitHub, v1.0](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.0).
 
 Il volume si è avvalso dell’assistenza dell’intelligenza artificiale per la ricostruzione delle fonti, la stesura e la revisione editoriale. Non è stato sottoposto a revisione accademica esterna.
 
