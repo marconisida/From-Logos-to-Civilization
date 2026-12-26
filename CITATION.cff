@@ -1,21 +1,32 @@
 cff-version: 1.2.0
-message: "Per citare il libro, usare il riferimento bibliografico qui indicato. Please cite the Italian edition of the book."
-title: "Dal Logos alla civiltà. Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali"
+message: "Cite the edition you consulted. See README for the Italian original and the English translation."
+title: "From Logos to Civilization. On Intelligence, Consciousness, and the Civilization of Artificial Intelligences"
 authors:
   - family-names: "Nisida"
     given-names: "Marco"
-version: "1.0"
+version: "1.1"
 date-released: 2026-12-26
 url: "https://github.com/marconisida/From-Logos-to-Civilization"
 preferred-citation:
   type: book
-  title: "Dal Logos alla civiltà. Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali"
+  title: "From Logos to Civilization. On Intelligence, Consciousness, and the Civilization of Artificial Intelligences"
   authors:
     - family-names: "Nisida"
       given-names: "Marco"
-  doi: "10.5281/zenodo.25650268"
   year: 2026
-  edition: "1.0"
+  edition: "1.1"
   languages:
-    - ita
-  url: "https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.0"
+    - eng
+  url: "https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1"
+references:
+  - type: book
+    title: "Dal Logos alla civiltà. Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali"
+    authors:
+      - family-names: "Nisida"
+        given-names: "Marco"
+    year: 2026
+    edition: "1.0"
+    languages:
+      - ita
+    doi: "10.5281/zenodo.25650268"
+    url: "https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.0"

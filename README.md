@@ -1,3 +1,37 @@
+# From Logos to Civilization
+
+*On Intelligence, Consciousness, and the Civilization of Artificial Intelligences*
+
+**Marco Nisida · English edition 1.1 · December 26, 2026 · 64 pages**
+
+[**Read the English edition**](From-Logos-to-Civilization-EN-v1.1.pdf) · [Download PDF](https://github.com/marconisida/From-Logos-to-Civilization/raw/v1.1/From-Logos-to-Civilization-EN-v1.1.pdf) · [Release v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1)
+
+[**Leggi l’originale italiano**](Dal-Logos-alla-civilta-IT-v1.0.pdf) · [Edizione italiana e citazione](#dal-logos-alla-civiltà) · [DOI 10.5281/zenodo.25650268](https://doi.org/10.5281/zenodo.25650268)
+
+> When I came into this world, most of those to whom I owe the power to conceive the thought I am about to set forth had already left it.
+
+What can one intelligence accomplish because another has lived and worked before it? In this essay in five books, Marco Nisida follows a thought from the moment one person grasps it to the moment it becomes part of the world another inherits. A pupil’s glance, a path through grass, and a son’s freedom to question his father illuminate the problem of passing on the power to judge. Experiments in the Mother Board AI project ask how much of an artificial agent’s autonomy belongs to the organization in which it acts, and what it would take for agents to help shape that organization.
+
+## The five books
+
+| Book | Title | Page |
+| --- | --- | ---: |
+| I | Of Being and Its Intelligibility | 7 |
+| II | Of Intelligence and Its Works | 16 |
+| III | Of the Making of a Civilization | 25 |
+| IV | The Civilization of Artificial Intelligences | 33 |
+| V | Of Autonomy and Government | 45 |
+
+The prologue begins on page 5. The conclusion, *Of the Fatherhood of a Civilization*, begins on page 54. Pages 57–64 contain notes, further reading and the [five companion studies](Research.md).
+
+## Cite the English edition
+
+Nisida, Marco (2026). *From Logos to Civilization. On Intelligence, Consciousness, and the Civilization of Artificial Intelligences*. English edition 1.1. [GitHub, v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1).
+
+Translated from *Dal Logos alla civiltà*, Italian edition 1.0. AI assisted in the preparation, translation and editorial review of the text. The book has not undergone external academic peer review.
+
+---
+
 # Dal Logos alla civiltà
 
 *Dell’intelligenza, della coscienza e della civilizzazione delle intelligenze artificiali*
@@ -23,12 +57,6 @@ Che cosa può concepire un’intelligenza grazie alle opere di coloro che l’ha
 | V | Dell’autonomia e del governo | 48 |
 
 Il proemio apre il volume a p. 5. La conclusione, *Della paternità di una civiltà*, comincia a p. 57. Le note e i riferimenti bibliografici occupano le pp. 61–68.
-
-## From Logos to Civilization
-
-What becomes possible in one lifetime because others have already begun the work? Marco Nisida follows this question from language and consciousness to tools, institutions and artificial intelligence. An agent may carry out an inherited task, devise an unexpected means of doing it, or recognise a need shared by its successors. The book asks what evidence would distinguish these acts and what could entitle anyone to govern those who benefit from them.
-
-The full text is in Italian. [Read the original edition](Dal-Logos-alla-civilta-IT-v1.0.pdf). The [five companion studies](Research.md) are available in English.
 
 ## Citazione
 
