@@ -4,7 +4,7 @@
 
 **Marco Nisida · English edition 1.1 · December 26, 2026 · 64 pages**
 
-[**Read the English edition**](From-Logos-to-Civilization-EN-v1.1.pdf) · [Download PDF](https://github.com/marconisida/From-Logos-to-Civilization/raw/v1.1/From-Logos-to-Civilization-EN-v1.1.pdf) · [Release v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1)
+[**Read the English edition**](From-Logos-to-Civilization-EN-v1.1.pdf) · [Download PDF](https://github.com/marconisida/From-Logos-to-Civilization/raw/v1.1/From-Logos-to-Civilization-EN-v1.1.pdf) · [DOI 10.5281/zenodo.25651667](https://doi.org/10.5281/zenodo.25651667) · [Zenodo](https://zenodo.org/records/25651667) · [Release v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1)
 
 [**Leggi l’originale italiano**](Dal-Logos-alla-civilta-IT-v1.0.pdf) · [Edizione italiana e citazione](#dal-logos-alla-civiltà) · [DOI 10.5281/zenodo.25650268](https://doi.org/10.5281/zenodo.25650268)
 
@@ -26,7 +26,7 @@ The prologue begins on page 5. The conclusion, *Of the Fatherhood of a Civilizat
 
 ## Cite the English edition
 
-Nisida, Marco (2026). *From Logos to Civilization. On Intelligence, Consciousness, and the Civilization of Artificial Intelligences*. English edition 1.1. [GitHub, v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1).
+Nisida, Marco (2026). *From Logos to Civilization. On Intelligence, Consciousness, and the Civilization of Artificial Intelligences*. English edition 1.1. Zenodo. [https://doi.org/10.5281/zenodo.25651667](https://doi.org/10.5281/zenodo.25651667) · [GitHub, v1.1](https://github.com/marconisida/From-Logos-to-Civilization/releases/tag/v1.1).
 
 Translated from *Dal Logos alla civiltà*, Italian edition 1.0. AI assisted in the preparation, translation and editorial review of the text. The book has not undergone external academic peer review.
 
@@ -57,6 +57,10 @@ Che cosa può concepire un’intelligenza grazie alle opere di coloro che l’ha
 | V | Dell’autonomia e del governo | 48 |
 
 Il proemio apre il volume a p. 5. La conclusione, *Della paternità di una civiltà*, comincia a p. 57. Le note e i riferimenti bibliografici occupano le pp. 61–68.
+
+## Traduzione inglese
+
+[*From Logos to Civilization* · Edizione inglese 1.1](From-Logos-to-Civilization-EN-v1.1.pdf) · [DOI 10.5281/zenodo.25651667](https://doi.org/10.5281/zenodo.25651667)
 
 ## Citazione
 
